@@ -1,0 +1,13 @@
+package app.antidoomscrolling.crypto
+
+enum class Rejection {
+    INVALID_FORMAT,
+    UNSUPPORTED_VERSION,
+    WRONG_MESSAGE_TYPE,
+    NO_ACTIVE_REQUEST,
+    REQUEST_ID_MISMATCH,
+    EXPIRED,
+    NONCE_MISMATCH,
+    NONCE_REPLAYED,
+    INVALID_SIGNATURE,
+}

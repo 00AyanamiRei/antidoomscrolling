@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">Визначає активні застосунки пулу для контролю спільного денного ліміту часу.</string>
+    <string name="overlay_block_title">Застосунок заблоковано</string>
+    <string name="overlay_block_reason_limit">Денний ліміт часу вичерпано.</string>
+    <string name="overlay_block_reason_degraded">Захист деградував: %1$s</string>
+    <string name="overlay_block_open_app">Відкрити Antidoomscrolling</string>
+    <string name="overlay_block_go_home">На головний екран</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Antidoomscrolling</string>
+    <string name="status_signature_encode_failed">Не вдалося закодувати підпис: %1$s</string>
+    <string name="status_ack_signed">Підписаний ACK QR готовий для партнера</string>
+    <string name="status_partner_request_dismissed">Запит партнера відхилено</string>
+    <string name="status_unlock_request_cancelled">Запит на розблокування скасовано</string>
+    <string name="status_bind_qr_generated">QR-код прив’язки згенеровано</string>
+    <string name="status_request_qr_generated">QR-код запиту згенеровано (дійсний 5 хв)</string>
+    <string name="status_access_window_timer">Вікно доступу відкрито (таймер)</string>
+    <string name="status_timer_request_started">Запит на розблокування за таймером розпочато</string>
+    <string name="status_qr_rejected">QR відхилено: %1$s</string>
+    <string name="status_partner_key_saved">Ключ прив’язки партнера збережено</string>
+    <string name="status_partner_req_received">Отримано запит на розблокування — підтвердьте біометрією для підпису</string>
+    <string name="status_no_partner_key">Ключ партнера ще не прив’язано</string>
+    <string name="status_partner_ack_rejected">ACK партнера відхилено: %1$s</string>
+    <string name="status_access_window_partner">Вікно доступу відкрито (партнер)</string>
+</resources>

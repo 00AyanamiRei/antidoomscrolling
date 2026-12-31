@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">Detects active pool apps to enforce the shared daily time limit.</string>
+    <string name="overlay_block_title">App blocked</string>
+    <string name="overlay_block_reason_limit">Daily time limit reached.</string>
+    <string name="overlay_block_reason_degraded">Protection degraded: %1$s</string>
+    <string name="overlay_block_open_app">Open Antidoomscrolling</string>
+    <string name="overlay_block_go_home">Go home</string>
+</resources>

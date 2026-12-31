@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Antidoomscrolling</string>
+    <string name="status_signature_encode_failed">Failed to encode signature: %1$s</string>
+    <string name="status_ack_signed">Signed ACK QR ready for partner</string>
+    <string name="status_partner_request_dismissed">Partner request dismissed</string>
+    <string name="status_unlock_request_cancelled">Unlock request cancelled</string>
+    <string name="status_bind_qr_generated">Binding QR generated</string>
+    <string name="status_request_qr_generated">Request QR generated (expires in 5 min)</string>
+    <string name="status_access_window_timer">Access window opened (timer)</string>
+    <string name="status_timer_request_started">Timer unlock request started</string>
+    <string name="status_qr_rejected">Rejected QR: %1$s</string>
+    <string name="status_partner_key_saved">Partner binding key saved</string>
+    <string name="status_partner_req_received">Unlock request received — confirm with biometrics to sign</string>
+    <string name="status_no_partner_key">No partner key bound yet</string>
+    <string name="status_partner_ack_rejected">Partner ACK rejected: %1$s</string>
+    <string name="status_access_window_partner">Access window opened (partner)</string>
+</resources>

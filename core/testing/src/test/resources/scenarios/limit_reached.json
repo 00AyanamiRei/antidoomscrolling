@@ -1,0 +1,28 @@
+{
+  "name": "limit-reached-blocks-pool-app",
+  "baseWallMs": 1767225600000,
+  "baseUptimeMs": 10000,
+  "bootCount": 1,
+  "zoneId": "UTC",
+  "dayId": "2026-01-01",
+  "poolPackages": ["com.example.video"],
+  "dailyLimitMs": 60000,
+  "phase": "ACTIVE",
+  "events": [
+    {
+      "type": "usage_session",
+      "packageName": "com.example.video",
+      "className": "MainActivity",
+      "startOffsetMs": 1000,
+      "durationMs": 60000
+    }
+  ],
+  "expect": {
+    "usedMs": 60000,
+    "dailyLimitMs": 60000,
+    "blocked": true,
+    "phase": "ACTIVE",
+    "dayId": "2026-01-01",
+    "notifications": ["LIMIT_REACHED"]
+  }
+}

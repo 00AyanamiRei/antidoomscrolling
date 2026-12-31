@@ -1,0 +1,33 @@
+{
+  "name": "onboarding-does-not-block-until-complete",
+  "baseWallMs": 1767225600000,
+  "baseUptimeMs": 10000,
+  "bootCount": 1,
+  "zoneId": "UTC",
+  "dayId": "2026-01-01",
+  "poolPackages": ["com.example.video"],
+  "dailyLimitMs": 60000,
+  "phase": "ONBOARDING",
+  "events": [
+    {
+      "type": "usage_session",
+      "packageName": "com.example.video",
+      "startOffsetMs": 1000,
+      "durationMs": 60000
+    },
+    {
+      "type": "complete_onboarding"
+    },
+    {
+      "type": "signals",
+      "accessibilityConnected": false,
+      "overlayAvailable": true
+    }
+  ],
+  "expect": {
+    "usedMs": 60000,
+    "blocked": true,
+    "phase": "ACTIVE",
+    "enforcementMode": "MINIMAL"
+  }
+}

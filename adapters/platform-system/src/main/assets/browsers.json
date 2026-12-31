@@ -1,0 +1,38 @@
+[
+  {
+    "packageName": "com.android.chrome",
+    "addressBarViewIds": [
+      "com.android.chrome:id/url_bar"
+    ]
+  },
+  {
+    "packageName": "org.mozilla.firefox",
+    "addressBarViewIds": [
+      "org.mozilla.firefox:id/mozac_browser_toolbar_url_view"
+    ]
+  },
+  {
+    "packageName": "com.microsoft.emmx",
+    "addressBarViewIds": [
+      "com.microsoft.emmx:id/url_bar"
+    ]
+  },
+  {
+    "packageName": "com.brave.browser",
+    "addressBarViewIds": [
+      "com.brave.browser:id/url_bar"
+    ]
+  },
+  {
+    "packageName": "com.opera.browser",
+    "addressBarViewIds": [
+      "com.opera.browser:id/url_field"
+    ]
+  },
+  {
+    "packageName": "com.sec.android.app.sbrowser",
+    "addressBarViewIds": [
+      "com.sec.android.app.sbrowser:id/location_bar_edit_text"
+    ]
+  }
+]

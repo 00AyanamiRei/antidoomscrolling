@@ -1,0 +1,45 @@
+# Gradle & Build outputs
+.gradle/
+.kotlin/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+*.apk
+*.aab
+
+# Local & IDE configuration
+local.properties
+.idea/
+*.iml
+.vscode/
+
+# Signing keys and secrets
+keystore.properties
+*.jks
+*.keystore
+*.pass.txt
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Internal planning & design docs (kept local only)
+CONTEXT.md
+tz.md
+functional-spec.md
+architecture.md
+database.md
+development-plan.md
+test-plan.md
+project-skeleton.md
+adr/
+images/
+
+# Exported diagnostics and logs
+*.log
+diagnostics-*.zip
+diagnostics-*.json
+
+# OS files
+.DS_Store
+Thumbs.db

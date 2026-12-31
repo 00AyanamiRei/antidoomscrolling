@@ -1,0 +1,29 @@
+{
+  "name": "day-rollover-resets-counter-and-unblocks",
+  "baseWallMs": 1767225600000,
+  "baseUptimeMs": 10000,
+  "bootCount": 1,
+  "zoneId": "UTC",
+  "dayId": "2026-01-01",
+  "poolPackages": ["com.example.video"],
+  "dailyLimitMs": 60000,
+  "phase": "ACTIVE",
+  "events": [
+    {
+      "type": "usage_session",
+      "packageName": "com.example.video",
+      "startOffsetMs": 1000,
+      "durationMs": 60000
+    },
+    {
+      "type": "day_rolled",
+      "newDayId": "2026-01-02"
+    }
+  ],
+  "expect": {
+    "usedMs": 0,
+    "dailyLimitMs": 60000,
+    "blocked": false,
+    "phase": "ACTIVE"
+  }
+}

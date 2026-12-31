@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_status_name">Protection status</string>
+    <string name="channel_warnings_name">Limit warnings</string>
+    <string name="channel_degraded_name">Protection alerts</string>
+    <string name="channel_window_name">Access window</string>
+    <string name="notif_status_title">Antidoomscrolling</string>
+    <string name="notif_status_body">Protection monitor is active</string>
+    <string name="notif_warning_5m">5 minutes remaining today</string>
+    <string name="notif_warning_1m">1 minute remaining today</string>
+    <string name="notif_limit_reached">Daily limit reached</string>
+    <string name="notif_degraded">Protection requires attention</string>
+    <string name="notif_window_expiring">Access window expires in 1 minute</string>
+</resources>
